@@ -7,21 +7,31 @@ Run: pip install -r requirements.txt; python -m flask --app app run
 
 ### Screenshot 2026 12 05 210827
 
-![Screenshot 2026 12 05 210827](screenshots/Screenshot 2026-12-05 210827.png)
+<img src="screenshots/Screenshot 2026-12-05 210827.png" width="100%">
+
+---
 
 ### Screenshot 2026 12 07 205936
 
-![Screenshot 2026 12 07 205936](screenshots/Screenshot 2026-12-07 205936.png)
+<img src="screenshots/Screenshot 2026-12-07 205936.png" width="100%">
+
+---
 
 ### Screenshot 2026 12 07 205943
 
-![Screenshot 2026 12 07 205943](screenshots/Screenshot 2026-12-07 205943.png)
+<img src="screenshots/Screenshot 2026-12-07 205943.png" width="100%">
+
+---
 
 ### Screenshot 2026 12 07 205950
 
-![Screenshot 2026 12 07 205950](screenshots/Screenshot 2026-12-07 205950.png)
+<img src="screenshots/Screenshot 2026-12-07 205950.png" width="100%">
+
+---
 
 ### Screenshot 2026 12 07 210002
 
-![Screenshot 2026 12 07 210002](screenshots/Screenshot 2026-12-07 210002.png)
+<img src="screenshots/Screenshot 2026-12-07 210002.png" width="100%">
+
+---
 
