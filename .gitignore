@@ -1,0 +1,17 @@
+__pycache__/
+.ipynb_checkpoints/
+.env
+.env.*
+*.pdf
+*.zip
+*.db
+*.sqlite3
+*.log
+*.csv
+*.xlsx
+*.txt
+!requirements.txt
+uploads/
+data/
+credentials.json
+token.json
