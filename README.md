@@ -7,7 +7,7 @@ Run: pip install -r requirements.txt; python -m flask --app app run
 
 ### Screenshot 2026 12 05 210827
 
-<img src="screenshots/Screenshot 2026-12-05 210827.png" width="100%">
+
 
 ---
 
